@@ -1,0 +1,26 @@
+{
+  "medicare": {
+    "n_rows": 3200,
+    "n_patients": 1400,
+    "readmission_rate": 0.3841,
+    "lr_roc_auc": 0.7428,
+    "lr_pr_auc": 0.6108,
+    "lgb_roc_auc": 0.7034,
+    "lgb_pr_auc": 0.574,
+    "leak_roc_auc": 0.9556,
+    "leak_pr_auc": 0.9525
+  },
+  "nusamart": {
+    "n_rows": 3650,
+    "n_skus": 10,
+    "ridge_wf_mae_mean": 10.96,
+    "hgb_wf_mae_mean": 9.82,
+    "hgb_wf_maes": [
+      10.72,
+      9.99,
+      9.25,
+      9.3
+    ],
+    "final_fold_r2": 0.9347
+  }
+}

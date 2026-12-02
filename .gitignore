@@ -5,3 +5,4 @@ dm_venv/
 .ipynb_checkpoints/
 .DS_Store
 *.log
+catboost_info/

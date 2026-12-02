@@ -1,0 +1,40 @@
+name: Verify Data Mining Experiments
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pandas polars duckdb pyarrow scipy scikit-learn lightgbm xgboost catboost optuna shap mlxtend pyod imbalanced-learn fastapi pydantic httpx joblib
+
+      - name: Generate deterministic NusaPay dataset (seed=42)
+        run: python data/generate_nusapay_data.py
+
+      - name: Smoke-test core chapter scripts & FastAPI schema
+        run: |
+          python chapters/bab_01/bab_01_business_understanding.py
+          python chapters/bab_02/bab_02_reproducible_env_polars_duckdb.py
+          python chapters/bab_03/bab_03_data_understanding_leakage_audit.py
+          python chapters/bab_05/bab_05_data_cleaning_temporal_split.py
+          python chapters/bab_06/bab_06_feature_engineering_multimodal_pipeline.py
+          python chapters/bab_07/bab_07_baseline_bias_variance_gate1.py
+          python chapters/bab_08/bab_08_imbalanced_threshold_optimization.py
+          python chapters/bab_09/bab_09_regression_expected_loss_temporal.py
+          python chapters/bab_14/bab_14_deployment_drift_holdout_gate2.py
+          python -c "from fastapi.testclient import TestClient; from app.api_fastapi import app; r = TestClient(app).get('/health'); assert r.status_code == 200; print('API Health OK:', r.json())"

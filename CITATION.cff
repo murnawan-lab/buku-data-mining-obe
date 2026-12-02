@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Data Mining Berbasis Project: Panduan CRISP-DM Modern, Algoritma Mutakhir, dan Implementasi Capstone End-to-End"
+message: "Jika Anda menggunakan kode, ekosistem dataset NusaPay, atau protokol eksperimen dari repositori ini dalam penelitian, skripsi, tesis, atau proyek Anda, silakan sitasi karya ini."
+type: software
+authors:
+  - family-names: "Murnawan"
+    given-names: ""
+repository-code: "https://github.com/murnawan-lab/buku-data-mining-obe"
+url: "https://github.com/murnawan-lab/buku-data-mining-obe"
+abstract: "Repositori resmi buku 'Data Mining Berbasis Project' karya Murnawan: implementasi 6 Fase CRISP-DM Modern (14 Bab), ekosistem dataset sintetis FinTech/BNPL NusaPay, studi kasus lintas domain, algoritma tabular mutakhir (LightGBM, XGBoost, CatBoost, Tabular MLP, TabPFN v2 recipe, HDBSCAN, UMAP, ECOD, FP-Growth, Optuna, Split Conformal Prediction, SHAP, Audit Fairness), prototipe FastAPI & Streamlit, serta template Capstone OBE."
+keywords:
+  - data-mining
+  - crisp-dm
+  - capstone-project
+  - conformal-prediction
+  - explainable-ai
+  - shap
+  - fairness
+  - mlops
+  - fintech-risk
+  - python
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
