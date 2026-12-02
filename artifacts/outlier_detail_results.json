@@ -1,0 +1,43 @@
+{
+  "q1": 119000.0,
+  "q3": 483000.0,
+  "iqr": 364000.0,
+  "upper_iqr": 1029000.0,
+  "median": 227000.0,
+  "mad": 134000.0,
+  "detectors": {
+    "iqr": {
+      "count": 821,
+      "pct": 10.26,
+      "risk_rate_pct": 24.36
+    },
+    "zscore": {
+      "count": 94,
+      "pct": 1.18,
+      "risk_rate_pct": 52.13
+    },
+    "mad": {
+      "count": 950,
+      "pct": 11.88,
+      "risk_rate_pct": 22.21
+    }
+  },
+  "strategies": {
+    "StandardScaler (Mentah)": {
+      "roc_auc": 0.8229,
+      "pr_auc": 0.51
+    },
+    "Trimming / Hapus Outlier IQR": {
+      "roc_auc": 0.8278,
+      "pr_auc": 0.5117
+    },
+    "Winsorizing (Capping P99)": {
+      "roc_auc": 0.8245,
+      "pr_auc": 0.5106
+    },
+    "Transformasi log1p + RobustScaler": {
+      "roc_auc": 0.8196,
+      "pr_auc": 0.5004
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# Errata & Catatan Pembaruan — *Data Mining Berbasis Project*
+# Errata & Catatan Pembaruan: *Data Mining Berbasis Project*
 
 Repositori ini dikelola secara berkelanjutan untuk menjaga kesesuaian kode sumber terhadap pembaruan versi Python, `scikit-learn`, `Polars`, `LightGBM`, `XGBoost`, `CatBoost`, `Optuna`, dan `SHAP`.
 

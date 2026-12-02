@@ -8,7 +8,7 @@
 Repositori resmi pendamping buku ***Data Mining Berbasis Project: Panduan CRISP-DM Modern, Algoritma Mutakhir, dan Implementasi Capstone End-to-End untuk Praktisi, Peneliti, dan Perguruan Tinggi*** karya **Murnawan**.
 
 - **Metodologi:** 6 Fase CRISP-DM Modern / CRISP-ML(Q) terstruktur menjadi **14 Bab** dengan **2 Checkpoint Gate** (*Design & Baseline Gate* dan *Production & Reproducibility Gate*).
-- **Worked Capstone Utama:** **NusaPay Digital Finance — Fraud, BNPL Credit Risk & Merchant Intelligence** (data multi-modal tabular + temporal + teks ringan, kelas timpang, *expected loss*, *merchant baskets*, *holdout* terkunci, dan simulasi *data drift* Q2 2026) + **2 Studi Kasus Lintas Domain** (*MediCare Clinical Readmission* & *NusaMart E-Commerce Demand/Return*).
+- **Worked Capstone Utama:** **NusaPay Digital Finance: Fraud, BNPL Credit Risk & Merchant Intelligence** (data multi-modal tabular + temporal + teks ringan, kelas timpang, *expected loss*, *merchant baskets*, *holdout* terkunci, dan simulasi *data drift* Q2 2026) + **2 Studi Kasus Lintas Domain** (*MediCare Clinical Readmission* & *NusaMart E-Commerce Demand/Return*).
 - **Stack Mutakhir 2025–2026:** `Polars`, `DuckDB`, `Parquet`, `scikit-learn` `Pipeline`/`ColumnTransformer`, `LightGBM`, `XGBoost`, `CatBoost`, `Tabular MLP` (+ resep Colab GPU `TabPFN v2`, *Nature* 2025), `HDBSCAN`, `UMAP`, `Isolation Forest`, `ECOD`, `FP-Growth`, `Optuna`, *Split Conformal Prediction*, `SHAP`, Audit *Fairness*, `FastAPI`, & `Streamlit`.
 
 ---
