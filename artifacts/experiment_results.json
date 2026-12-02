@@ -1,0 +1,454 @@
+{
+  "bab1_2": {
+    "n_main": 8000,
+    "n_holdout": 1500,
+    "n_drift": 1500,
+    "n_users": 2307,
+    "n_merchants": 180,
+    "main_risk_rate": 0.095,
+    "holdout_risk_rate": 0.094,
+    "drift_risk_rate": 0.196,
+    "csv_kb": 1554.0,
+    "parquet_kb": 339.8,
+    "compression_ratio": 4.57,
+    "read_pd_csv_ms": 12.95,
+    "read_pd_pq_ms": 35.31,
+    "read_pl_pq_ms": 16.54,
+    "channel_summary": [
+      {
+        "payment_channel": "BNPL-6M",
+        "n_tx": 1341,
+        "avg_amount_idr": 443940.0,
+        "risk_rate_pct": 14.77
+      },
+      {
+        "payment_channel": "BNPL-3M",
+        "n_tx": 2065,
+        "avg_amount_idr": 460212.0,
+        "risk_rate_pct": 12.2
+      },
+      {
+        "payment_channel": "E-Wallet",
+        "n_tx": 2075,
+        "avg_amount_idr": 478133.0,
+        "risk_rate_pct": 7.33
+      },
+      {
+        "payment_channel": "QRIS",
+        "n_tx": 2519,
+        "avg_amount_idr": 453224.0,
+        "risk_rate_pct": 6.27
+      }
+    ]
+  },
+  "bab3": {
+    "missing_pct": {
+      "geo_distance_km": 5.42,
+      "avg_tx_30d_idr": 4.11,
+      "tx_note_text": 3.79,
+      "kyc_level": 2.38
+    },
+    "duplicate_tx_id": 0,
+    "corr_chargeback_leak": 0.9145,
+    "corr_collection_leak": 0.8775,
+    "corr_utilization": 0.165
+  },
+  "bab4": {
+    "channel_risk_pct": {
+      "QRIS": 6.27,
+      "E-Wallet": 7.33,
+      "BNPL-3M": 12.2,
+      "BNPL-6M": 14.77
+    },
+    "velocity_risk_pct": {
+      "1-2": 6.8,
+      "3-4": 8.45,
+      "5-6": 10.85,
+      "7-9": 8.73,
+      "10+": 94.31
+    },
+    "tx_amount_p99": 3315210.0000000047
+  },
+  "bab5_6": {
+    "n_train": 5999,
+    "n_val": 2001,
+    "train_risk_rate": 0.095,
+    "val_risk_rate": 0.095,
+    "leak_roc_auc": 0.9998,
+    "leak_pr_auc": 0.9983,
+    "notxt_roc_auc": 0.8507,
+    "notxt_pr_auc": 0.5456,
+    "multimodal_roc_auc": 0.911,
+    "multimodal_pr_auc": 0.6653,
+    "n_features_after_prep": 45
+  },
+  "bab7": {
+    "dummy_roc_auc": 0.5,
+    "dummy_pr_auc": 0.095,
+    "logreg_roc_auc": 0.9089,
+    "logreg_pr_auc": 0.6648,
+    "logreg_brier": 0.0511,
+    "logreg_pr_ci": [
+      0.6637,
+      0.5977,
+      0.7197
+    ]
+  },
+  "bab8": {
+    "default_th_05_f1": 0.5139,
+    "default_th_05_recall": 0.3895,
+    "default_th_05_savings_idr": 89733680.0,
+    "opt_th": 0.1,
+    "opt_th_f1": 0.5016,
+    "opt_th_recall": 0.8421,
+    "opt_th_precision": 0.3571,
+    "opt_th_savings_idr": 121105600.0,
+    "savings_gain_idr": 31371920.0
+  },
+  "bab9": {
+    "ridge": {
+      "mae": 25719.954,
+      "rmse": 175574.215,
+      "r2": 0.722,
+      "smape_pct": 32.936
+    },
+    "hgb_log": {
+      "mae": 26413.233,
+      "rmse": 198241.958,
+      "r2": 0.646,
+      "smape_pct": 32.274
+    },
+    "walk_forward_mae": [
+      43021.0,
+      22887.4,
+      26767.2,
+      28874.4
+    ]
+  },
+  "bab10": [
+    {
+      "model": "CatBoost",
+      "roc_auc": 0.9091,
+      "pr_auc": 0.6658,
+      "pr_ci_lo": 0.5986,
+      "pr_ci_hi": 0.7205,
+      "brier": 0.0513,
+      "fit_sec": 1.53
+    },
+    {
+      "model": "LogisticReg",
+      "roc_auc": 0.9089,
+      "pr_auc": 0.6648,
+      "pr_ci_lo": 0.5973,
+      "pr_ci_hi": 0.7177,
+      "brier": 0.0511,
+      "fit_sec": 0.36
+    },
+    {
+      "model": "HistGB",
+      "roc_auc": 0.8994,
+      "pr_auc": 0.6635,
+      "pr_ci_lo": 0.5961,
+      "pr_ci_hi": 0.7193,
+      "brier": 0.0514,
+      "fit_sec": 1.19
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.9017,
+      "pr_auc": 0.6522,
+      "pr_ci_lo": 0.582,
+      "pr_ci_hi": 0.7048,
+      "brier": 0.0525,
+      "fit_sec": 0.64
+    },
+    {
+      "model": "LightGBM",
+      "roc_auc": 0.8948,
+      "pr_auc": 0.6481,
+      "pr_ci_lo": 0.5799,
+      "pr_ci_hi": 0.7085,
+      "brier": 0.0533,
+      "fit_sec": 0.75
+    },
+    {
+      "model": "TabularMLP",
+      "roc_auc": 0.9011,
+      "pr_auc": 0.6438,
+      "pr_ci_lo": 0.5768,
+      "pr_ci_hi": 0.6996,
+      "brier": 0.0532,
+      "fit_sec": 1.35
+    },
+    {
+      "model": "RandomForest",
+      "roc_auc": 0.87,
+      "pr_auc": 0.5739,
+      "pr_ci_lo": 0.5058,
+      "pr_ci_hi": 0.6339,
+      "brier": 0.061,
+      "fit_sec": 1.66
+    }
+  ],
+  "bab11": {
+    "hdbscan_clusters": 4,
+    "hdbscan_noise_pct": 4.44,
+    "hdbscan_silhouette": 0.4588,
+    "iso_unsupervised_roc_auc": 0.7569,
+    "ecod_unsupervised_roc_auc": 0.7113,
+    "risk_rate_top5_iso_pct": 53.75,
+    "risk_rate_top5_ecod_pct": 43.5,
+    "fpgrowth_n_rules": 64,
+    "top_rules": [
+      {
+        "ant": "DigitalGoods_Voucher, Insurance_Micro",
+        "con": "BNPL_Electronics",
+        "support": 0.091,
+        "confidence": 0.91,
+        "lift": 3.078
+      },
+      {
+        "ant": "BNPL_Electronics",
+        "con": "DigitalGoods_Voucher, Insurance_Micro",
+        "support": 0.091,
+        "confidence": 0.309,
+        "lift": 3.078
+      },
+      {
+        "ant": "EWallet_TopUp, Telco_DataPack",
+        "con": "Utilities_PLN_Water",
+        "support": 0.152,
+        "confidence": 0.982,
+        "lift": 2.546
+      },
+      {
+        "ant": "Utilities_PLN_Water",
+        "con": "EWallet_TopUp, Telco_DataPack",
+        "support": 0.152,
+        "confidence": 0.395,
+        "lift": 2.546
+      },
+      {
+        "ant": "Insurance_Micro",
+        "con": "BNPL_Electronics, DigitalGoods_Voucher",
+        "support": 0.091,
+        "confidence": 0.355,
+        "lift": 2.487
+      }
+    ]
+  },
+  "bab12": {
+    "optuna_best_cal_pr_auc": 0.6738,
+    "best_params": {
+      "n_estimators": 147,
+      "num_leaves": 17,
+      "learning_rate": 0.0213,
+      "min_child_samples": 17,
+      "subsample": 0.7707,
+      "colsample_bytree": 0.7121,
+      "reg_lambda": 8.8642
+    },
+    "val_raw_brier": 0.054,
+    "val_cal_brier": 0.0504,
+    "val_cal_pr_auc": 0.672,
+    "val_cal_roc_auc": 0.9058,
+    "business_threshold": 0.07,
+    "val_net_savings_idr": 117513120.0,
+    "conformal_qhat": 0.7411,
+    "conformal_empirical_coverage": 0.9545,
+    "conformal_abstain_pct": 5.85,
+    "wilcoxon_lgb_vs_lr": {
+      "lr_cv_mean": 0.6194,
+      "lr_cv_sd": 0.0353,
+      "lgb_cv_mean": 0.625,
+      "lgb_cv_sd": 0.037,
+      "pvalue": 0.54688
+    }
+  },
+  "bab13": {
+    "top5_shap": [
+      [
+        "late_payments_90d",
+        0.2883
+      ],
+      [
+        "txt_truncatedsvd3",
+        0.1736
+      ],
+      [
+        "tx_velocity_24h",
+        0.152
+      ],
+      [
+        "txt_truncatedsvd5",
+        0.1514
+      ],
+      [
+        "account_age_days",
+        0.1045
+      ]
+    ],
+    "local_tx_id": "TX-42-006173",
+    "local_prob": 0.9861,
+    "fairness_region": [
+      {
+        "group": "Tier-1",
+        "n": 925,
+        "base_rate": 0.08,
+        "selection_rate": 0.3146,
+        "recall_tpr": 0.8919,
+        "precision": 0.2268,
+        "pr_auc": 0.6491,
+        "disparate_impact_ratio": 0.991
+      },
+      {
+        "group": "Tier-2",
+        "n": 698,
+        "base_rate": 0.1003,
+        "selection_rate": 0.2794,
+        "recall_tpr": 0.8571,
+        "precision": 0.3077,
+        "pr_auc": 0.6831,
+        "disparate_impact_ratio": 0.88
+      },
+      {
+        "group": "Tier-3",
+        "n": 378,
+        "base_rate": 0.1217,
+        "selection_rate": 0.3175,
+        "recall_tpr": 0.913,
+        "precision": 0.35,
+        "pr_auc": 0.7201,
+        "disparate_impact_ratio": 1.0
+      }
+    ],
+    "fairness_age": [
+      {
+        "group": "18-24",
+        "n": 470,
+        "base_rate": 0.1319,
+        "selection_rate": 0.3511,
+        "recall_tpr": 0.871,
+        "precision": 0.3273,
+        "pr_auc": 0.6807,
+        "disparate_impact_ratio": 1.0
+      },
+      {
+        "group": "25-34",
+        "n": 733,
+        "base_rate": 0.0805,
+        "selection_rate": 0.281,
+        "recall_tpr": 0.8305,
+        "precision": 0.2379,
+        "pr_auc": 0.532,
+        "disparate_impact_ratio": 0.8005
+      },
+      {
+        "group": "35-44",
+        "n": 524,
+        "base_rate": 0.0897,
+        "selection_rate": 0.313,
+        "recall_tpr": 0.9362,
+        "precision": 0.2683,
+        "pr_auc": 0.8083,
+        "disparate_impact_ratio": 0.8915
+      },
+      {
+        "group": "45+",
+        "n": 274,
+        "base_rate": 0.0803,
+        "selection_rate": 0.2591,
+        "recall_tpr": 0.9545,
+        "precision": 0.2958,
+        "pr_auc": 0.7671,
+        "disparate_impact_ratio": 0.7381
+      }
+    ]
+  },
+  "bab14": {
+    "holdout": {
+      "roc_auc": 0.9279,
+      "pr_auc": 0.7185,
+      "pr_ci": [
+        0.7204,
+        0.6482,
+        0.7847
+      ],
+      "brier": 0.0462,
+      "recall": 0.922,
+      "precision": 0.2882,
+      "f1": 0.4392,
+      "net_savings_idr": 77410360.0
+    },
+    "drift_q2_perf": {
+      "roc_auc": 0.8967,
+      "pr_auc": 0.7433,
+      "brier": 0.0893
+    },
+    "drift_table": [
+      {
+        "feature": "utilization_ratio",
+        "ref_mean": 0.2587,
+        "cur_mean": 0.4056,
+        "psi": 3.3809,
+        "ks_stat": 0.4513,
+        "ks_pvalue": 0.0,
+        "status": "KRITIS (Drift Kuat)"
+      },
+      {
+        "feature": "geo_distance_km",
+        "ref_mean": 24.0507,
+        "cur_mean": 36.5588,
+        "psi": 0.4614,
+        "ks_stat": 0.2855,
+        "ks_pvalue": 0.0,
+        "status": "KRITIS (Drift Kuat)"
+      },
+      {
+        "feature": "tx_velocity_24h",
+        "ref_mean": 3.2954,
+        "cur_mean": 4.2867,
+        "psi": 0.3109,
+        "ks_stat": 0.2273,
+        "ks_pvalue": 0.0,
+        "status": "KRITIS (Drift Kuat)"
+      },
+      {
+        "feature": "account_age_days",
+        "ref_mean": 579.1929,
+        "cur_mean": 476.65,
+        "psi": 0.1542,
+        "ks_stat": 0.1145,
+        "ks_pvalue": 0.0,
+        "status": "WASPADA (Drift Sedang)"
+      },
+      {
+        "feature": "tx_amount_idr",
+        "ref_mean": 454641.2735,
+        "cur_mean": 638697.3333,
+        "psi": 0.0898,
+        "ks_stat": 0.1241,
+        "ks_pvalue": 0.0,
+        "status": "STABIL"
+      },
+      {
+        "feature": "device_change_flag",
+        "ref_mean": 0.1057,
+        "cur_mean": 0.2293,
+        "psi": 0.0,
+        "ks_stat": 0.1236,
+        "ks_pvalue": 0.0,
+        "status": "STABIL"
+      }
+    ],
+    "fastapi_sample_response": {
+      "calibrated_risk_probability": 0.9667,
+      "business_threshold": 0.07,
+      "risk_flag": 1,
+      "conformal_prediction_set": [
+        1
+      ],
+      "recommended_action": "BLOCK_OR_STEP_UP_AUTH"
+    }
+  }
+}

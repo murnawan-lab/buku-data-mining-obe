@@ -1,0 +1,12 @@
+Tingkat Risiko per Kanal Pembayaran:
+  - QRIS      : 6.27%
+  - E-Wallet  : 7.33%
+  - BNPL-3M   : 12.20%
+  - BNPL-6M   : 14.77%
+
+Tingkat Risiko per Kelompok Velocity 24 Jam:
+  - 1-2   tx/24j : 6.80%
+  - 3-4   tx/24j : 8.45%
+  - 5-6   tx/24j : 10.85%
+  - 7-9   tx/24j : 8.73%
+  - 10+   tx/24j : 94.31%

@@ -1,0 +1,23 @@
+Evaluasi Final Set Holdout Terkunci (Jan-Feb 2026, n=1,500):
+  ROC-AUC=0.9279 | PR-AUC=0.7185 (95% CI [0.6482, 0.7847]) | Brier=0.0462
+  Recall=0.922 | Precision=0.288 | Net Savings = Rp77,410,360
+
+Monitoring Data Drift (Produksi Q2 2026 vs Baseline Train):
+           feature    psi  ks_stat                 status
+ utilization_ratio 3.3809   0.4513    KRITIS (Drift Kuat)
+   geo_distance_km 0.4614   0.2855    KRITIS (Drift Kuat)
+   tx_velocity_24h 0.3109   0.2273    KRITIS (Drift Kuat)
+  account_age_days 0.1542   0.1145 WASPADA (Drift Sedang)
+     tx_amount_idr 0.0898   0.1241                 STABIL
+device_change_flag 0.0000   0.1236                 STABIL
+
+Uji Endpoint FastAPI POST /predict (HTTP 200):
+{
+  "calibrated_risk_probability": 0.9667,
+  "business_threshold": 0.07,
+  "risk_flag": 1,
+  "conformal_prediction_set": [
+    1
+  ],
+  "recommended_action": "BLOCK_OR_STEP_UP_AUTH"
+}

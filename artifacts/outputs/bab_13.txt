@@ -1,0 +1,18 @@
+Top 5 Fitur Global SHAP (Rata-rata |SHAP|):
+  1. late_payments_90d           : 0.2883
+  2. txt_truncatedsvd3           : 0.1736
+  3. tx_velocity_24h             : 0.1520
+  4. txt_truncatedsvd5           : 0.1514
+  5. account_age_days            : 0.1045
+
+Contoh Adverse Action Explanation (TX-42-006173, p=98.61%):
+  - tx_velocity_24h           : +1.6074
+  - geo_distance_km           : +1.0040
+  - amount_to_avg30d_ratio    : +0.6888
+  - txt_truncatedsvd5         : +0.2630
+
+Audit Fairness Berdasarkan Wilayah (region_tier):
+ group   n  base_rate  selection_rate  recall_tpr  disparate_impact_ratio
+Tier-1 925      0.080           0.315       0.892                   0.991
+Tier-2 698      0.100           0.279       0.857                   0.880
+Tier-3 378      0.122           0.317       0.913                   1.000

@@ -1,0 +1,4 @@
+Dimensi Matriks Fitur Setelah ColumnTransformer Multi-Modal : 45 kolom
+  - Tanpa Fitur Teks (Tabular saja)     : ROC-AUC=0.8507 | PR-AUC=0.5456
+  - Dengan Fitur Teks (TF-IDF + SVD 6)  : ROC-AUC=0.9110 | PR-AUC=0.6653
+  - Peningkatan PR-AUC dari Multi-Modal : +0.1198

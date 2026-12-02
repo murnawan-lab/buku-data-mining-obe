@@ -1,0 +1,4 @@
+Evaluasi Regresi Expected Loss (Target Kontinu IDR — TransformedTargetRegressor log1p):
+  - Ridge Regression (log1p)     : MAE=Rp25,720 | RMSE=Rp175,574 | R2=0.7223 | sMAPE=32.94%
+  - HistGradientBoosting (log1p) : MAE=Rp26,413 | RMSE=Rp198,242 | R2=0.6460 | sMAPE=32.27%
+  - Walk-Forward 4-Fold MAE      : F1=Rp43,021, F2=Rp22,887, F3=Rp26,767, F4=Rp28,874

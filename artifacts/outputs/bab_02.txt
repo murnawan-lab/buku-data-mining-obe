@@ -1,0 +1,9 @@
+Ukuran File  : CSV = 1554.0 KB | Parquet = 339.8 KB (hemat 4.57x)
+Waktu Baca   : pandas CSV = 12.95 ms | pandas Parquet = 35.31 ms | Polars Parquet = 16.54 ms
+
+Ringkasan DuckDB per Kanal Pembayaran:
+payment_channel  n_tx  avg_amount_idr  risk_rate_pct
+        BNPL-6M  1341        443940.0          14.77
+        BNPL-3M  2065        460212.0          12.20
+       E-Wallet  2075        478133.0           7.33
+           QRIS  2519        453224.0           6.27

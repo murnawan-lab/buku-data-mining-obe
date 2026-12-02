@@ -1,0 +1,12 @@
+HDBSCAN + UMAP : 4 segmen utama | Noise = 4.44% | Silhouette = 0.4588
+Anomaly Detection Tanpa Label (vs base rate 9.50%):
+  - Isolation Forest : ROC-AUC=0.7569 | Risiko pada Top-5% Anomali = 53.75%
+  - ECOD (PyOD)      : ROC-AUC=0.7113 | Risiko pada Top-5% Anomali = 43.50%
+
+Top 5 Aturan Asosiasi FP-Growth (n_rules=64):
+                                  ant                                    con  support  confidence  lift
+DigitalGoods_Voucher, Insurance_Micro                       BNPL_Electronics    0.091       0.910 3.078
+                     BNPL_Electronics  DigitalGoods_Voucher, Insurance_Micro    0.091       0.309 3.078
+        EWallet_TopUp, Telco_DataPack                    Utilities_PLN_Water    0.152       0.982 2.546
+                  Utilities_PLN_Water          EWallet_TopUp, Telco_DataPack    0.152       0.395 2.546
+                      Insurance_Micro BNPL_Electronics, DigitalGoods_Voucher    0.091       0.355 2.487

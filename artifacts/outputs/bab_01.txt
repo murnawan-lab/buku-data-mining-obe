@@ -1,0 +1,4 @@
+NusaPay Dataset Main     : 8,000 transaksi | 2,307 user | 180 merchant
+Proporsi Risiko (Main)   : 9.50% (760 kasus positif)
+Median Nominal Transaksi : Rp227,000
+Total Eksposur Risiko    : Rp761,317,000

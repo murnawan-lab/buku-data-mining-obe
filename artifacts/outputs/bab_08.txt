@@ -1,0 +1,4 @@
+Perbandingan Threshold Default (0,50) vs Cost-Sensitive Optimal (0.10):
+  - Default (0,50) : Recall=0.389 | Precision=0.755 | F1=0.514 | Net Savings = Rp89,733,680
+  - Optimal (0.10) : Recall=0.842 | Precision=0.357 | F1=0.502 | Net Savings = Rp121,105,600
+  - Tambahan Penghematan Bisnis : +Rp31,371,920

@@ -1,0 +1,8 @@
+Optuna Best Trial PR-AUC (Cal Set) : 0.6738
+Kalibrasi Isotonic (Val Set)       : PR-AUC=0.6720 | ROC-AUC=0.9058 | Brier 0.0540 -> 0.0504
+Threshold Bisnis Optimal           : 0.07 (Net Savings = Rp117,513,120)
+Split Conformal (alpha=0,05)       : q_hat=0.7411 | Cakupan Empiris=95.45% | Abstain=5.85%
+Uji Paired Wilcoxon (8-Fold GroupKFold user_id):
+  - LogisticRegression : 0.6194 +/- 0.0353
+  - LightGBM Tuned     : 0.6250 +/- 0.0370
+  - Wilcoxon p-value   : 0.54688

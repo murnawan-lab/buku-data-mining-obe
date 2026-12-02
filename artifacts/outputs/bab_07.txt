@@ -1,0 +1,4 @@
+Benchmark Baseline (Validasi Temporal, n=2,001):
+  1. DummyClassifier (Prior)    : ROC-AUC=0.5000 | PR-AUC=0.0950 | Brier=0.0859
+  2. LogisticRegression Baseline: ROC-AUC=0.9089 | PR-AUC=0.6648 | Brier=0.0511
+     Bootstrap 95% CI PR-AUC    : [0.5977, 0.7197]

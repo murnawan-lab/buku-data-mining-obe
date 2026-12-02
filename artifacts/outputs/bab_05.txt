@@ -1,0 +1,8 @@
+Temporal Split (Cutoff 2025-07-01):
+  Train (2024-01 s.d. 2025-06): 5,999 baris (risk=9.50%)
+  Val   (2025-07 s.d. 2025-12): 2,001 baris (risk=9.50%)
+  Holdout Terkunci (Jan-Feb 2026): 1,500 baris
+
+Eksperimen Bukti Target Leakage:
+  - Model BOCOR (+post_tx cols) : ROC-AUC=0.9998 | PR-AUC=0.9983  <-- SEMU!
+  - Model BERSIH (Anti-Leakage) : ROC-AUC=0.9110 | PR-AUC=0.6653
